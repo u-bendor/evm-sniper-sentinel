@@ -1,5 +1,8 @@
 # evm-sniper-sentinel
 
+
+[![CI](https://github.com/u-bendor/evm-sniper-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/u-bendor/evm-sniper-sentinel/actions/workflows/ci.yml)
+
 High-concurrency, asynchronous EVM on-chain event monitor featuring automatic multi-RPC circuit-breaker failover, bounded block-range pagination, and real-time Telegram webhook alerting.
 
 ## Architecture
